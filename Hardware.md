@@ -31,4 +31,4 @@ Both scales were amplified with the HX711 amplifier, while the scale's calibrati
 
 The pressure sensor was completely DIY, the idea was to construct a very sensitive push button, so that even light objects could trigger a HIGH voltage. The solution was to consider two aluminum foil leaves. When the two foils were in contact, the circuit would close and the output would be high, otherwise the circuit would be open and the voltage LOW.
 
-An important thing to note is that due to the buttons cheap design, switch bouncing was a big issue, even though in an application level, the multi interrupt triggering had no effect, we managed to cure it by placing a small capacitor in parallel. Other debouncing approaches include software techniques.
+An important thing to note is that due to the buttons cheap design, switch bouncing was a big issue, even though in an application level, the multi interrupt triggering had no effect, we managed to cure it by placing a small capacitor in parallel. Other debouncing approaches include software techniques .
