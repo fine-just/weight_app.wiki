@@ -6,45 +6,57 @@ Additional commands can be sent from the arduino Serial with the arduino\example
 
 Commands and description
 
-*AT+IPR=19200
+* AT+IPR=19200
+
 set baud rate
 
 
-*AT+CGMM
+* AT+CGMM
+
 module model
 
-*AT+CGMR
+* AT+CGMR
+
 firmware version
 
-*AT+CGSN
+* AT+CGSN
+
 imei code
 
-*AT+CMNB=2
+* AT+CMNB=2
+
 preferred order NB-IoT
 
-*AT+CNMP=2
+* AT+CNMP=2
+
 preffered mode selection automatic
 
 
-*AT+CBANDCFG="NB-IOT",20
+* AT+CBANDCFG="NB-IOT",20
+
 select band
 
 
-*AT+COPS=?
+* AT+COPS=?
+
 available networks
 
 
-AT+COPS=1,2,"20205"
+* AT+COPS=1,2,"20205"
+
 1nce roaming with vodafone
 
 
-*AT+CLTS=1
+* AT+CLTS=1
+
 receive network time updating
 
 
-*AT+CGATT=1
+* AT+CGATT=1
+
 attatch to gprs
 
 
-*AT+CSQ
+* AT+CSQ
+
 Signal strength
